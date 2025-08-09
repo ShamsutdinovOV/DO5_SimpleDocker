@@ -1,0 +1,13 @@
+version: "3"
+services:
+    container_1:
+        build: ./my_docker_part05/
+        container_name: nginx_05 
+
+    container_2:
+        build: ./my_docker_part06/
+        container_name: nginx_06
+        ports: 
+            - 80:8080  
+
+      
